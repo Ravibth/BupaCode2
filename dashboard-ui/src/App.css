@@ -1,0 +1,155 @@
+.dashboard {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 1.75rem;
+  margin: 0 0 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.controls input {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--border, #e5e4e7);
+  border-radius: 6px;
+  min-width: 120px;
+}
+
+.controls button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: var(--accent, #aa3bff);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.controls button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.controls button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  padding: 0.75rem 1rem;
+  background: #fef2f2;
+  color: #b91c1c;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: var(--text);
+  margin-bottom: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.meta .badge {
+  background: var(--accent-bg, rgba(170, 59, 255, 0.1));
+  color: var(--accent);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.meta-errors {
+  width: 100%;
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  color: #b91c1c;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  background: var(--code-bg, #f4f3ec);
+  border: 1px solid var(--border, #e5e4e7);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+.card h3, .card h4 {
+  font-size: 1rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.banner {
+  margin-bottom: 1rem;
+}
+
+.blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.block {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.block:last-child {
+  border-bottom: none;
+}
+
+.events ul, .recommendations ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.events li, .recommendations li {
+  margin: 0.25rem 0;
+}
+
+.recommendations .tags {
+  font-size: 0.85em;
+  color: var(--text);
+}
+
+.hint {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .error {
+    background: rgba(185, 28, 28, 0.2);
+  }
+}

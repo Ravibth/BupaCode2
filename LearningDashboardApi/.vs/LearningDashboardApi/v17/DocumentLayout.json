@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BupaCode2\\LearningDashboardApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB7A5B7-D8AE-C65A-8592-A5484AFD8E17}|LearningDashboardApi.csproj|c:\\bupacode2\\learningdashboardapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB7A5B7-D8AE-C65A-8592-A5484AFD8E17}|LearningDashboardApi.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB7A5B7-D8AE-C65A-8592-A5484AFD8E17}|LearningDashboardApi.csproj|c:\\bupacode2\\learningdashboardapi\\controllers\\learnerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB7A5B7-D8AE-C65A-8592-A5484AFD8E17}|LearningDashboardApi.csproj|solutionrelative:controllers\\learnerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB7A5B7-D8AE-C65A-8592-A5484AFD8E17}|LearningDashboardApi.csproj|c:\\bupacode2\\learningdashboardapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB7A5B7-D8AE-C65A-8592-A5484AFD8E17}|LearningDashboardApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\BupaCode2\\LearningDashboardApi\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\BupaCode2\\LearningDashboardApi\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T17:16:51.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LearnersController.cs",
+              "DocumentMoniker": "C:\\BupaCode2\\LearningDashboardApi\\Controllers\\LearnersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LearnersController.cs",
+              "ToolTip": "C:\\BupaCode2\\LearningDashboardApi\\Controllers\\LearnersController.cs",
+              "RelativeToolTip": "Controllers\\LearnersController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T10:21:52.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BupaCode2\\LearningDashboardApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BupaCode2\\LearningDashboardApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:43:14.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

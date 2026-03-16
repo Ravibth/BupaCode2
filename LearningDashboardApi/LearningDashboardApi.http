@@ -1,0 +1,6 @@
+@LearningDashboardApi_HostAddress = http://localhost:5085
+
+GET {{LearningDashboardApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
